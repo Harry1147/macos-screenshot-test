@@ -1,0 +1,22 @@
+{
+  "name": "macos-screenshot-test",
+  "version": "1.0.0",
+  "description": "Test different screenshot methods on macOS to find one without overlay",
+  "type": "module",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.42.0"
+  },
+  "keywords": [
+    "macos",
+    "screenshot",
+    "test",
+    "overlay"
+  ],
+  "author": "Harry Wang",
+  "license": "MIT"
+}
